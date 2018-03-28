@@ -1,13 +1,19 @@
-## Rails Command Line
-[http://guides.rubyonrails.org/command_line.html](http://guides.rubyonrails.org/command_line.html)
-
-### Commands
+### Getting Started
+#### Install
 ```
-$ rails console
-$ rails server
-$ bin/rails
-$ rails generate
-$ rails dbconsole
+gem install rails
+```
+#### Create new
+```
 $ rails new app_name
 ```
-Add `-h` for more info.
+
+#### Preview
+Rails comes with a web server called Puma that provides immediate web browser access to your application.
+```
+# Launch Puma web server
+$ rails server
+```
+
+### Resources
+[http://guides.rubyonrails.org/command_line.html](http://guides.rubyonrails.org/command_line.html)
